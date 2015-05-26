@@ -31,10 +31,10 @@ The 4 component system classes are prefixed with "Game", so they are called Game
 
 In Pocket the component system is really easy to use:
 
-{{{
+```
 GameWorld world;
 GameObject* object = world.CreateObject();
-}}}
+```
 
 Here we create an empty GameWorld and create an empty GameObject in it.
 A GameWorld is always needed to create any GameObjects, so you cannot go:
