@@ -140,7 +140,7 @@ public:
     }
 };
 
-class Logic : public GameState {
+class Logic : public GameState<Logic> {
     GameWorld world;
     GameObject* object;
     
