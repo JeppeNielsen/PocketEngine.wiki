@@ -1,9 +1,6 @@
 
 # Component System
-Pocket is based on a component design instead of the more traditionally inheritance design.
-The main reason is that a component design is more flexible than an inhertance based one.
-
-The component design in Pocket is fully data driven, it means that no logic is in the components only data lives there.
+The component system in Pocket is designed so that components only consists of data. This means that no logic is put there. Logic is restricted to systems.
 
 This design is inspired by a library called [http://gamadu.com/artemis/ Artemis]
 
