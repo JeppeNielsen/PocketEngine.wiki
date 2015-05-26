@@ -67,15 +67,15 @@ lets see how these two components are defined:
     };
 ```
 
-Here we are creating the components using a macro called "Component" which is defined something like this:
-{{{
+Here we are creating the components using a macro called "Component" which is defined like this:
+```
     #define Component(ClassName) class ClassName : public GameComponent<ClassName> {
-}}}
+```
 
 Now before these components actually do anything we need to add some logic to them. That is done through GameSystems:
 
 lets define a system that updates a GameObject's Position using it's Velocity. This is so we can move the car or bullet with simple physics:
-{{{
+```
 class PositionUpdater : public GameSystem {
 public:
     void Initialize() {
@@ -89,25 +89,25 @@ public:
         }
     }
 };
-}}}
+```
 
-Here we specify in the {{{ Initialize()}}} method that we are only interested in GameObjects that has a Position and a Velocity component, since we need both to be able to update an object's position.
+Here we specify in the ` Initialize() ` method that we are only interested in GameObjects that has a Position and a Velocity component, since we need both to be able to update an object's position.
 This simple system will work on all objects we add to our world. So we need to say to our GameWorld that we need this system added, we do it like this:
-{{{
+```
     world.CreateSystem<PositionUpdater>();
-}}}
+```
 
-Now the system is added and it will get it's {{{ Update(float dt)}}} method called every time we update the world like this:
-{{{
+Now the system is added and it will get it's ` Update(float dt) ` method called every time we update the world like this:
+```
     world.Update(dt);
-}}}
-Where {{{ dt }}} is the delta time, ie time passed since last frame.
+```
+Where ` dt ` is the delta time, ie time passed since last frame.
 
 Now every time a GameObject has a Position and a Velocity component added it will automatically be updated through this system. Really useful.
 
 Our complete logic program looks like this:
 
-´
+```
 #include "Engine.hpp"
 #include "GameWorld.hpp"
 #include "Vector3.hpp"
@@ -164,4 +164,4 @@ int main() {
     Engine e;
     e.Start<Logic>();
 }
-´
+```
