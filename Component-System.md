@@ -2,9 +2,9 @@
 # Component System
 The component system in Pocket is designed so that components only consists of data. This means that no logic is put there. Logic is restricted to systems.
 
-This design is inspired by a library called [http://gamadu.com/artemis/ Artemis]
+This design is inspired by a library called [Artemis](https://code.google.com/p/artemis-framework/)
 
-Also this article [http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/ Entity Systems are the future of MMOG development] will be a good read
+Also this article [Entity Systems are the future of MMOG development](http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/) will be a good read
 
 In Pocket we operate with 4 key concepts to get our logic to play together:
 
