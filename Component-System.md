@@ -1,15 +1,15 @@
 
 # Component System
-Nano is based on a component design instead of the more traditionally inheritance design.
+Pocket is based on a component design instead of the more traditionally inheritance design.
 The main reason is that a component design is more flexible than an inhertance based one.
 
-The component design in Nano is fully data driven, it means that no logic is in the components only data lives there.
+The component design in Pocket is fully data driven, it means that no logic is in the components only data lives there.
 
 This design is inspired by a library called [http://gamadu.com/artemis/ Artemis]
 
 Also this article [http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/ Entity Systems are the future of MMOG development] will be a good read
 
-In Nano we operate with 4 key concepts to get our logic to play together:
+In Pocket we operate with 4 key concepts to get our logic to play together:
 
  * World
  * Object
@@ -23,7 +23,7 @@ The world is a container object that contains objects, components and systems. T
 Objects can be anything in a game, like a cube, particle system, tree, texture, mesh, or just about anything you can imagine. An object does really nothing on it's own. You need to add properties to them via components for then to be useful. Basically objects are just what connects components.
  
  === Component ===
-Components are what adds properties to your objects in your game. In Nano components are just data. No logic is going on in components, although simple getter and setter logic is ok. 
+Components are what adds properties to your objects in your game. In Pocket components are just data. No logic is going on in components, although simple getter and setter logic is ok. 
  
  === System ===
 Systems are where the logic happens, here you tell a system to operate on different component types and it is it's job to modify the component data over time.
@@ -33,7 +33,7 @@ Systems are where the logic happens, here you tell a system to operate on differ
 
 The 4 component system classes are prefixed with "Game", so they are called GameWorld, GameObject, GameComponent, and GameSystem.
 
-In Nano the component system is really easy to use:
+In Pocket the component system is really easy to use:
 {{{
     GameWorld world;
     GameObject* object = world.CreateObject();
@@ -111,12 +111,12 @@ Now every time a GameObject has a Position and a Velocity component added it wil
 
 Our complete logic program looks like this:
 
-{{{
+´
 #include "Engine.hpp"
 #include "GameWorld.hpp"
 #include "Vector3.hpp"
 
-using namespace Nano;
+using namespace Pocket;
 
 // define our components (data only)
 Component(Position)
@@ -168,16 +168,4 @@ int main() {
     Engine e;
     e.Start<Logic>();
 }
-}}}
-
-
-
-
-
-
-
-
-
-
-
-
+´
