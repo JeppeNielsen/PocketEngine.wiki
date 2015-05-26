@@ -25,37 +25,37 @@ Components are what adds properties to your objects in your game. In Pocket comp
 ### System
 Systems are where the logic happens, here you tell a system to operate on different component types and it is it's job to modify the component data over time.
 
-
 ## Example
 The 4 component system classes are prefixed with "Game", so they are called GameWorld, GameObject, GameComponent, and GameSystem.
 
 In Pocket the component system is really easy to use:
 
 ```
-GameWorld world;
-GameObject* object = world.CreateObject();
+    GameWorld world;
+    GameObject* object = world.CreateObject();
 ```
 
 Here we create an empty GameWorld and create an empty GameObject in it.
 A GameWorld is always needed to create any GameObjects, so you cannot go:
 
-`GameObject* object = new GameObject();`
-
+```
+    GameObject* object = new GameObject();
+```
 this will result in a compile error, since the GameObject's contructor is private and thus can only be created through the GameWorld class.
 
 Since an empty GameObject is really not useful lets add some components to it:
 
-{{{
+```
     object->AddComponent<Position>();
     object->AddComponent<Velocity>();
-}}}
+```
 
 This will make our GameObject contain two Components: a Position and a Velocity component.
 Lets say our object is a thing that needs both a position and a velocity, such as a car or a bullet or something like that.
 
 lets see how these two components are defined:
 
-{{{
+```
     Component(Position)
     public:
         Vector3 Position;
@@ -65,7 +65,7 @@ lets see how these two components are defined:
     public:
         Vector3 Velocity;
     };
-}}}
+```
 
 Here we are creating the components using a macro called "Component" which is defined something like this:
 {{{
