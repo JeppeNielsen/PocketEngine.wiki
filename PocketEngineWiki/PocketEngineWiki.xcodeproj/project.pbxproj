@@ -10,12 +10,14 @@
 		72FFDA921B164B1800494010 /* Component-System.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = "Component-System.md"; path = "../Component-System.md"; sourceTree = "<group>"; };
 		72FFDA931B164B1800494010 /* Getting-Started.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = "Getting-Started.md"; path = "../Getting-Started.md"; sourceTree = "<group>"; };
 		72FFDA941B164B1800494010 /* Home.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = Home.md; path = ../Home.md; sourceTree = "<group>"; };
+		72FFDA951B164CC900494010 /* Examples.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Examples.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
 		72FFDA8B1B164B0B00494010 = {
 			isa = PBXGroup;
 			children = (
+				72FFDA951B164CC900494010 /* Examples.md */,
 				72FFDA921B164B1800494010 /* Component-System.md */,
 				72FFDA931B164B1800494010 /* Getting-Started.md */,
 				72FFDA941B164B1800494010 /* Home.md */,
